@@ -12,7 +12,7 @@
         let json_text = localStorage.getItem(user_email);
         let json_obj_data = JSON.parse(json_text);
         profile_name.innerHTML = atob(json_obj_data.Name);
-        profile_username.innerHTML = "Mr.  "+atob(json_obj_data.Name);
+        profile_username.innerHTML = atob(json_obj_data.Name);
 
         // profile DP coding
 
