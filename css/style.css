@@ -1,0 +1,229 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    
+}
+#main{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(127 , 0 , 255);  /* fallback for old browsers */
+    background: linear-gradient(264deg, rgba(127,0,255,0.14889705882352944) 0%, rgba(255,0,255,0.1516981792717087) 100%); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    position: relative;
+    /* border: 1px solid red; */
+
+    
+
+    /* background-color: pink; */
+}
+
+.container{
+    width: 280px;
+    height: auto;
+    background-color: white;
+    box-shadow: 0px 0px 10px #ccc;
+    /* border: 1px solid red; */
+    position: relative;
+
+
+}
+
+/* login page */
+/* 
+#login_page{
+    display: none;
+} */
+
+#login_page h2 , #sign_up h2{
+    font-family: ubuntu;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 25px;
+}
+
+#login_email, #login_pass{
+    border: none;
+    border-bottom: 1px solid #ccc;
+    color: #727272;
+    
+    /* padding-right: 40px; */
+}
+
+#login_btn{
+    background: #7F00FF;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #E100FF, #7F00FF);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #E100FF, #7F00FF); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    color: white;
+}
+
+#login_p, #sign_p{
+    font-size: 15px;
+    margin-top: 6px;
+    margin-left: 9px;
+    text-align: center;
+}
+
+#login_page span, #sign_up span{
+    color: blue;
+    cursor: pointer;
+}
+
+#login_err, #sign_err{
+    color: red;
+    font-size: 14px;
+    font-family: sans-serif;
+    
+}
+
+.fas{
+    color: red;
+    font-size: 15px;
+    position: absolute;
+    top: 0;
+    
+}
+
+#a, #b, #c, #d, #e, #f{
+    display: none;
+}
+
+#a{
+    margin-top: 110px;
+    margin-left: 200px;
+    /* color: blue; */
+}
+
+#b{
+    margin-top: 170px;
+    margin-left: 200px;
+}
+
+#c, #d, #e, #f{
+    margin-top: 85px;
+    margin-left: 210px;
+}
+
+#d{
+    margin-top: 150px;
+}
+
+#e{
+    margin-top: 210px;
+}
+
+#f{
+    margin-top: 270px;
+}
+
+#login_pass_err, #email_err{
+    color: red;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-left: 330px;
+    border: 1px solid red;
+
+    
+
+}
+
+#login_email_warning , #login_pass_warning{
+    color: red;
+    position: relative;
+    /* margin-left: 20px;    */
+    display: none;
+    /* border: 1px solid red; */
+    width: 151px;
+
+}
+
+#login_email_mark{
+    position: absolute;
+    /* margin-top: -203px; */
+    /* border: 1px solid blue; */
+    display: none;
+
+}
+
+#login_pass_mark{
+    /* margin-top: 334px; */
+    border: 1px solid red;
+
+    display: none;
+
+}
+
+
+
+
+/* signup page */
+
+
+
+ #sign_up{
+    display:none ;
+} 
+
+#sign_user, #sign_email, #sign_phone, #sign_pass{
+    border: none;
+    border-bottom: 1px solid #ccc;
+    color: #727272;
+}
+
+#sign_btn{
+    background: #7F00FF;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #E100FF, #7F00FF);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #E100FF, #7F00FF); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    color: white;
+}
+
+#sign_user_err, #sign_email_err, #sign_phone_err, #sign_pass_err{
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: red;
+    display: none;
+    
+}
+
+#sign_user_err{
+    margin-top: 80px;
+    margin-left: 132px;
+}
+
+#sign_email_err{
+    margin-top: 140px;
+    margin-left: 132px;
+}
+
+#sign_phone_err{
+    margin-top: 200px;
+    margin-left: 125px;
+}
+
+#sign_pass_err{
+    margin-top: 260px;
+    margin-left: 132px;
+}
+
+#exist_id{
+    margin-left: 20px;
+    font-size: 13px;
+    color: red;
+    font-family: ubuntu;
+    display: none;
+    margin-top: 3px;
+}
+
+#exist_mark{
+    margin-top: 178px;
+    display: none;
+}
+
+
+
+
